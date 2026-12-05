@@ -5,7 +5,7 @@
     align-items: flex-start;
     min-height: 130vh;
     width: 350px;
-    color: #DAF1DE;
+    color: #b8c9b4;
     padding: 1.5em;
     padding-top: 5em;
     gap: 12px;
@@ -120,7 +120,7 @@
     background-color: #157f5b;
     padding: 0.75em 2em;
     border-radius: 10px;
-    color: white;
+    color: #b8c9b4;
     cursor: pointer;
 }
 
@@ -129,7 +129,7 @@
     flex-direction: column;
     gap: 2em;
     align-items: center;
-    background-color: rgb(42, 83, 50);
+    background-color: #0B2B26;
     padding: 2em;
     width: 75%;
     border-radius: 20px;
