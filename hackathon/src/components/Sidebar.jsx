@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { Link } from 'react-router'
 import "./Sidebar.css"
 import { subjects as data } from "../utils/data.js"
 
@@ -6,10 +7,6 @@ export function Sidebar(){
 
     const [open, setOpen] = useState(null)
     const [chapterOpen, setChapterOpen] = useState(null)
-
-
-    
-
 
     function openSubject(name){
 
@@ -43,9 +40,10 @@ export function Sidebar(){
     return(
         <div className="sidebar">
             <div className="sidebar-title">
-                <h2>Notes</h2>
+                <h2><Link to="/" className="sidebar-title-text">Notes</Link></h2>
             </div>
             <div className="sidebar-files">
+                <div></div>
                 {Object.keys(data).map((sub, index) => (
                     <div className="subject" key={index}>
                         <button
