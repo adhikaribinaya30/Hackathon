@@ -41,13 +41,16 @@ export function Sidebar(){
 
         if (!trimmed || data[trimmed]) return;
 
-        setData((prev) => ({
-            ...prev,
-            [trimmed]: {} 
-        }));
+        const updatedData = {
+            ...data,
+            [trimmed]: {}
+        };
 
         setNewSubject("");
         setIsAdding(false);
+
+        setData(updatedData);
+        localStorage.setItem("data", JSON.stringify(updatedData));
     }
 
     return(
@@ -111,12 +114,12 @@ export function Sidebar(){
                                             <div className="files-inner">
                                                 {data[sub][chap].map((f) => (
                                                     <Link
-  to={`/pdf?title=${encodeURIComponent(f.title)}&file=${encodeURIComponent(f.link)}`}
-  className="recents-link"
-  key={f.link}
->
-  {f.title}
-</Link>
+                                                        to={`/pdf?title=${encodeURIComponent(f.title)}&file=${encodeURIComponent(f.link)}`}
+                                                        className="recents-link"
+                                                        key={f.link}
+                                                    >
+                                                        {f.title}
+                                                    </Link>
                                                 ))}
                                             </div>
                                         </div>
