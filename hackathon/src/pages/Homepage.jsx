@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import { useState, useEffect } from 'react'
+import { useState } from "react"
 
 export function Homepage() {
 
@@ -10,7 +10,7 @@ export function Homepage() {
         setInput(e.target.value);
     }
 
-    function handleAdd(e) {
+    function handleAdd() {
         if (input   .trim() === "") return;
         setList([...list, input]);
         setInput("")
