@@ -1,10 +1,19 @@
-import { Link } from 'react-router'
+import { Sidebar } from '../components/Sidebar'
+import { Mostvisited } from '../components/Mostvisited'
+import { Recents } from '../components/Recents'
+import './Dashboard.css'
+import { Title } from '../components/title'
 
 export function Dashboard() {
     return(
-        <>
-            <h1>PAGE 2</h1>
-            <Link to="/"> <p> Back to HomePage </p> </Link>
-        </> 
+        <div className='dashboard-main'>
+            <Sidebar />
+            <div className='dashboard-files-area'>
+                <Title />
+                <Mostvisited />
+                <Recents />
+            </div>
+            
+        </div> 
     )
 }

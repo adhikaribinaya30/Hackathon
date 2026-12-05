@@ -4,7 +4,7 @@ import "./Homepage.css"
 export function Homepage() {
 
     return(
-        <div className='dashboard-main'>
+        <div className='home'>
             <nav className='home-navbar'>
                 <ul>
                     <li className='home-logo'>NoteMilau</li>

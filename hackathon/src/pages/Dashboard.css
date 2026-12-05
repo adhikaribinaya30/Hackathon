@@ -1,0 +1,15 @@
+.dashboard-main{
+    display: flex;
+    flex-direction: row;
+    background: linear-gradient(135deg,#548264 , #124840);
+    gap: 5em;
+    min-width: fit-content;
+    max-width: 100vw;
+}
+
+.dashboard-files-area{
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 5em;
+}

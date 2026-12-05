@@ -1,17 +1,10 @@
-.title{  
+.title {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     min-height: 10vh;
-    width: 98%;
-    color: rgb(228, 185, 74);
-    padding: 1.5em;
-    font-size: larger;
-    gap: 123px;
-
-    margin-top: -2em;
-    margin-left: 22em;
-    margin-bottom:2em;
-
-    
+    width: calc(100% - 350px);
+    margin-left: 275px;
+    color: rgb(255, 255, 255);
+    font-size: 2em;
 }

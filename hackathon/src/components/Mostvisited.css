@@ -1,41 +1,98 @@
-
 .home-mostvisited {
+    min-height: 10em;
     background-color: #051F20;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
-    min-height: fit-content;
     color: #DAF1DE;
-    margin: 1em;
-    margin-top: 1em;
-    margin-left: 28em;
-    margin-right:6em;
+    border-radius: 30px;
     padding: 2em;
-    padding-top: 0.1em;
-    border-radius: 60px;
-    height: 10em;
-    font-family: cursive;
-    gap: -30px;
+    gap: 12px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 50em;
+}
+
+#mostvisited-files {
+    background-color: #0B2B26;
+    padding: 1em 2em;
+    width: 90%;
+    border-radius: 30px;
+}
+
+.subject-btn,
+.chapter-btn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: none;
+    background: transparent;
+    color: #DAF1DE;
+
+    font-size: 1.2em;
+    font-family: Helvetica, sans-serif;
+    padding: 12px;
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+.subject-btn:hover,
+.chapter-btn:hover {
+    color: #8EB69B;
+}
+
+.arrow {
+    font-size: 0.7em;
+    transition: transform 0.3s ease;
+}
+
+.arrow.rotated {
+    transform: rotate(180deg);
+}
+
+
+.dropdown,
+.files {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s ease;
+}
+
+.dropdown.open,
+.files.open {
+    grid-template-rows: 1fr;
+}
+
+.dropdown-inner,
+.files-inner {
+    overflow: hidden;
+    min-height: 0;
+}
+
+.dropdown-inner {
+    padding-left: 1.5em;
+}
+
+.chapter-btn {
+    justify-content: flex-start;
+    font-size: 1em;
+}
+
+.files-inner {
+    display: flex;
+    flex-direction: column;
+    padding-left: 2em;
 }
 
 #mostvisited {
     padding: 0.5em;
     width: 98%;
-    height: fit-content;
-    border-radius: 60px;
+    height: max-content;
     font-size: large;
     
-}
-
-#mostvisited-files {
-    background-color: #0B2B26;
-    padding: 1em 1em;
-    width: 90%;
-    height: max-content;
-    border-radius: 60px;
-    transition: all 0.35s ease;
 }
 
 .mostvisited-link {
@@ -44,8 +101,8 @@
     text-decoration: none;
     margin: 0.9em;
     font-family: Helvetica, sans-serif;
-    font-size: 1.1em;
-    line-height: 1;
+    font-size: 1.2em;
+    line-height: 1.5;
     transition: color 0.3s ease,
                 transform 0.3s ease,
                 text-shadow 0.3s ease;

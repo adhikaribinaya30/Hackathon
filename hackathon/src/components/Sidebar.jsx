@@ -1,6 +1,6 @@
-
 import { useState } from "react"
 import "./Sidebar.css"
+import { subjects as data } from "../utils/data.js"
 
 export function Sidebar(){
 
@@ -8,33 +8,7 @@ export function Sidebar(){
     const [chapterOpen, setChapterOpen] = useState(null)
 
 
-    let subjects = {
-
-        Maths : {
-            "Chapter 1: Introduction" : [
-                "Exercise 1.1",
-                "Exercise 1.2"
-            ],
-
-            "Chapter 2: Algebra" : [
-                "Exercise 2.1",
-                "Exercise 2.2"
-            ]
-        },
-
-        Nepali : {
-            "Chapter 1: मेरो देश" : [
-                "Exercise 1",
-                "Exercise 2"
-            ],
-
-            "Chapter 2: हाम्रो संस्कृति" : [
-                "Exercise 1",
-                "Exercise 2"
-            ]
-        }
-
-    }
+    
 
 
     function openSubject(name){
@@ -52,107 +26,68 @@ export function Sidebar(){
     }
 
 
-    function openChapter(name){
+    function openChapter(subject, chapter){
 
-        if(chapterOpen == name){
+        const key = `${subject}-${chapter}`;
+        if(chapterOpen == key){
             setChapterOpen(null)
         }
 
         else{
-            setChapterOpen(name)
+            setChapterOpen(key)
         }
 
     }
 
 
     return(
-        <>
-
         <div className="sidebar">
-
             <div className="sidebar-title">
                 <h2>Notes</h2>
             </div>
-
-
             <div className="sidebar-files">
-
-                {Object.keys(subjects).map((sub) => (
-
-                    <div className="subject" key={sub}>
-
+                {Object.keys(data).map((sub, index) => (
+                    <div className="subject" key={index}>
                         <button
                             className="subject-btn"
                             onClick={() => openSubject(sub)}
                         >
-
                             {sub}
-
                             <span className={open == sub ? "arrow rotated" : "arrow"}>
                                 ▼
                             </span>
-
                         </button>
-
-
                         <div className={open == sub ? "dropdown open" : "dropdown"}>
-
                             <div className="dropdown-inner">
-
-                                {Object.keys(subjects[sub]).map((chap) => (
-
+                                {Object.keys(data[sub]).map((chap) => (
                                     <div className="chapter" key={chap}>
-
                                         <button
                                             className="chapter-btn"
-                                            onClick={() => openChapter(chap)}
+                                            onClick={() => openChapter(sub, chap)}
                                         >
-
                                              {chap}
-
                                         </button>
-
-
-                                        <div className={chapterOpen == chap ? "files open" : "files"}>
-
+                                        <div className={chapterOpen == `${sub}-${chap}` ? "files open" : "files"}>
                                             <div className="files-inner">
-
-                                                {subjects[sub][chap].map((f) => (
-
+                                                {data[sub][chap].map((f) => (
                                                     <a
-                                                        href="#"
+                                                        href={f.link}
                                                         className="recents-link"
-                                                        key={f}
+                                                        key={f.title}
                                                     >
-
-                                                         {f}
-
+                                                         {f.title}
                                                     </a>
-
                                                 ))}
-
                                             </div>
-
                                         </div>
-
                                     </div>
-
                                 ))}
-
                             </div>
-
                         </div>
-
                     </div>
-
                 ))}
-
             </div>
-
         </div>
-
-        </>
-
     )
 
 }
