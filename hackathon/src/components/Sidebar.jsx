@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import "./Sidebar.css"
 import { subjects as initialData } from "../utils/data.js"
 
+
 export function Sidebar(){
 
     const [data, setData] = useState(initialData);
@@ -109,13 +110,13 @@ export function Sidebar(){
                                         <div className={chapterOpen == `${sub}-${chap}` ? "files open" : "files"}>
                                             <div className="files-inner">
                                                 {data[sub][chap].map((f) => (
-                                                    <a
-                                                        href={f.link}
-                                                        className="recents-link"
-                                                        key={f.title}
-                                                    >
-                                                         {f.title}
-                                                    </a>
+                                                    <Link
+  to={`/pdf?title=${encodeURIComponent(f.title)}&file=${encodeURIComponent(f.link)}`}
+  className="recents-link"
+  key={f.link}
+>
+  {f.title}
+</Link>
                                                 ))}
                                             </div>
                                         </div>
