@@ -1,5 +1,9 @@
 .dashboard-main {
-  background: linear-gradient(135deg, #0B2B26, #235347);
+  background: url("../images/background.jpeg");
+  background-size: cover;
+
+  background-position: center;
+  background-repeat: no-repeat;
   min-height: 100vh;
 }
 
@@ -26,6 +30,7 @@
 .home-logo {
   color: aliceblue;
   font-size: 2em;
+  font-family: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana;
 }
 
 .home-start {

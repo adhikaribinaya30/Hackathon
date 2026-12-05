@@ -20,7 +20,6 @@ export function Homepage() {
                     </div>
                     <p className='home-p'>Your thoughts, neatly organized and always within reach</p>
                 </div>
-                <img src="" alt="IMAGE" />
             </main>
         </div>
     )
