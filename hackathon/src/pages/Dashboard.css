@@ -1,7 +1,7 @@
 .dashboard-main{
     display: flex;
     flex-direction: row;
-    background: linear-gradient(135deg,#2a5440 , #25392f);
+    background: linear-gradient(135deg,#1a4530 , #25392f);
     gap: 5em;
     min-width: fit-content;
     max-width: 100vw;
