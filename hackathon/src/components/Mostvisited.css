@@ -1,0 +1,63 @@
+
+.home-mostvisited {
+    background-color: #051F20;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    min-height: fit-content;
+    color: #DAF1DE;
+    margin: 1em;
+    margin-top: 1em;
+    margin-left: 28em;
+    margin-right:6em;
+    padding: 2em;
+    padding-top: 0.1em;
+    border-radius: 60px;
+    height: 10em;
+    font-family: cursive;
+    gap: -30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+#mostvisited {
+    padding: 0.5em;
+    width: 98%;
+    height: fit-content;
+    border-radius: 60px;
+    font-size: large;
+    
+}
+
+#mostvisited-files {
+    background-color: #0B2B26;
+    padding: 1em 1em;
+    width: 90%;
+    height: max-content;
+    border-radius: 60px;
+    transition: all 0.35s ease;
+}
+
+.mostvisited-link {
+    display: inline-block;
+    color: #8EB69B;
+    text-decoration: none;
+    margin: 0.9em;
+    font-family: Helvetica, sans-serif;
+    font-size: 1.1em;
+    line-height: 1;
+    transition: color 0.3s ease,
+                transform 0.3s ease,
+                text-shadow 0.3s ease;
+}
+
+.mostvisited-link:hover {
+    color: #DAF1DE;
+    transform: translateX(8px);
+    text-shadow: 0 0 10px rgba(218, 241, 222, 0.3);
+}
+
+#mostvisited-files:hover {
+    background-color: #163832;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
