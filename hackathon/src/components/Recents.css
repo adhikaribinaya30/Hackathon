@@ -1,13 +1,13 @@
 .home-recents {
     height: auto;
     min-height: 10em;
-    background-color: #051F20;
+    background-color: #b8c9b4;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
     min-height: fit-content;
-    color: #DAF1DE;
+    color: #0B2B26;
     border-radius: 30px;
     padding: 2em;
     height: 10em;
