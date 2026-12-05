@@ -1,31 +1,27 @@
 import { Link } from 'react-router'
-import { useState } from "react"
+import "./Homepage.css"
 
 export function Homepage() {
 
-    const [list, setList] = useState(["Make Dinner", "Wash Clothes"]);
-    const [input, setInput] = useState("");
-
-    function handleinp(e) {
-        setInput(e.target.value);
-    }
-
-    function handleAdd() {
-        if (input   .trim() === "") return;
-        setList([...list, input]);
-        setInput("")
-    }
-
     return(
-        <>
-            <Link to="/page2"><h1> LIST </h1></Link>
-            <ul>
-                {list.map((item, index) => (
-                    <li key={index}>{item}</li>  
-                ))}
-            </ul>
-            <input value={input} onChange={handleinp} placeholder="Add task"></input>
-            <button onClick = {handleAdd}>Add</button>
-        </>
+        <div className='dashboard-main'>
+            <nav className='home-navbar'>
+                <ul>
+                    <li className='home-logo'>NoteMilau</li>
+                    <li><Link to="/dashboard" className='home-start'>START</Link></li>
+                </ul>
+            </nav>
+
+            <main className='home-main'>
+                <div className='home-h1-grp home-text'>
+                    <div>
+                        <h1 className='home-h1 home-h1-1'>Notes Organized</h1>
+                        <h1 className='home-h1 home-h1-2'>Efforlessly.</h1>
+                    </div>
+                    <p className='home-p'>Your thoughts, neatly organized and always within reach</p>
+                </div>
+                <img src="" alt="IMAGE" />
+            </main>
+        </div>
     )
 }

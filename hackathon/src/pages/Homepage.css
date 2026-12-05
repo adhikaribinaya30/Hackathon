@@ -1,0 +1,69 @@
+.dashboard-main {
+  background: linear-gradient(135deg, #0B2B26, #235347);
+  min-height: 100vh;
+}
+
+.home-navbar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7rem;
+  background: transparent;
+  padding: 3rem 7rem 0 5rem;
+}
+
+.home-navbar ul {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.home-logo {
+  color: aliceblue;
+  font-size: 2em;
+}
+
+.home-start {
+  background-color: #157f5b;
+  padding: 0.75em 2em;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.home-main {
+  display: flex;
+  height: 70vh;
+  padding: 0 5em;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-h1-grp {
+  font-size: 2em;
+  color: white;
+}
+
+.home-h1 {
+  margin: 0;
+}
+
+.home-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home-h1-2 {
+  color: wheat;
+}
+
+.home-p {
+  font-size: 1.1rem;
+  margin: 0;
+}
