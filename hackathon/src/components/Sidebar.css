@@ -117,3 +117,27 @@
     color: #DAF1DE;
     transform: translateX(8px);
 }
+
+.add-subject-submit-button{
+    border: none;
+    background-color: #157f5b;
+    padding: 0.75em 2em;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.add-subject{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    align-items: center;
+    background-color: rgb(42, 83, 50);
+    padding: 2em;
+    width: 75%;
+    border-radius: 20px;
+}
+
+.add-subject-input{
+    padding: .5em 1.5em;
+}
