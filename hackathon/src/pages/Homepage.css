@@ -30,7 +30,8 @@
 .home-logo {
   color: aliceblue;
   font-size: 2em;
-  font-family: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana;
+  font-family: cursive;
+  font-variant-caps: all-petite-caps;
 }
 
 .home-start {
