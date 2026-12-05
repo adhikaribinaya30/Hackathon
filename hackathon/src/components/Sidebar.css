@@ -1,4 +1,4 @@
-.sidebar{
+.sidebar {
     background-color: #051F20;
     display: flex;
     flex-direction: column;
@@ -9,17 +9,17 @@
     padding: 1.5em;
     padding-top: 5em;
     gap: 12px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
-.sidebar-title-text{
+.sidebar-title-text {
     text-decoration: none;
     font-size: 1.5em;
     color: white;
 }
 
 
-.sidebar-title{
+.sidebar-title {
     padding: 0.5em 1em;
     width: 90%;
     font-size: large;
@@ -27,7 +27,7 @@
 }
 
 
-.sidebar-files{
+.sidebar-files {
     background-color: #0B2B26;
     padding: 1em;
     width: 90%;
@@ -36,7 +36,7 @@
 }
 
 
-.subject-btn, .chapter-btn{
+.subject-btn {
     width: 100%;
     display: flex;
     justify-content: space-between;
@@ -52,58 +52,55 @@
 }
 
 
-.subject-btn:hover, .chapter-btn:hover{
+.subject-btn:hover {
     color: #8EB69B;
 }
 
 
-.arrow{
+.arrow {
     font-size: 0.7em;
     transition: 0.3s;
 }
 
-.arrow.rotated{
+.arrow.rotated {
     transform: rotate(180deg);
 }
 
 
-.dropdown, .files{
+.dropdown,
+.files {
     display: grid;
     grid-template-rows: 0fr;
     transition: grid-template-rows 0.35s ease;
 }
 
 
-.dropdown.open, .files.open{
+.dropdown.open,
+.files.open {
     grid-template-rows: 1fr;
 }
 
 
-.dropdown-inner, .files-inner{
+.dropdown-inner,
+.files-inner {
     overflow: hidden;
     min-height: 0;
 }
 
 
-.dropdown-inner{
+.dropdown-inner {
     padding-left: 1em;
 }
 
 
-.chapter-btn{
-    justify-content: flex-start;
-    font-size: 0.95em;
-}
-
-
-.files-inner{
+.files-inner {
     display: flex;
     flex-direction: column;
     padding-left: 1.5em;
 }
 
 
-.recents-link{
+.recents-link {
     display: block;
     color: #8EB69B;
     text-decoration: none;
@@ -113,12 +110,12 @@
 }
 
 
-.recents-link:hover{
+.recents-link:hover {
     color: #DAF1DE;
     transform: translateX(8px);
 }
 
-.add-subject-submit-button{
+.add-subject-submit-button {
     border: none;
     background-color: #157f5b;
     padding: 0.75em 2em;
@@ -127,7 +124,7 @@
     cursor: pointer;
 }
 
-.add-subject{
+.add-subject {
     display: flex;
     flex-direction: column;
     gap: 2em;
@@ -138,6 +135,34 @@
     border-radius: 20px;
 }
 
-.add-subject-input{
+.add-subject-input {
     padding: .5em 1.5em;
+}
+
+.add-cancel-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.cancel-button {
+    background-color: #555;
+}
+
+.cancel-button:hover {
+    background-color: #444;
+}
+
+.add-pdf-btn {
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.add-pdf-btn:hover {
+    opacity: 0.8;
 }
